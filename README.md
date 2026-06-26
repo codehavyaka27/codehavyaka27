@@ -1,16 +1,72 @@
-## Hi there 👋
+# Hi 👋, I'm Sumanth Hegde
 
-<!--
-**codehavyaka27/codehavyaka27** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## About Me
 
-Here are some ideas to get you started:
+🎓 Engineering student passionate about **Backend Development, FinTech, AI, and Distributed Systems**
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+💻 Currently building projects involving:
+
+* Trading infrastructure
+* Exchange systems
+* Artificial Intelligence
+* Full-stack web applications
+
+🌱 Currently learning:
+
+* Data Structures and Algorithms
+* System Design
+* High-performance backend systems
+* Cloud technologies
+
+---
+
+## Tech Stack
+
+### Languages
+
+C++ • Java • Python • JavaScript • TypeScript
+
+### Frontend
+
+React • Next.js • Tailwind CSS
+
+### Backend
+
+Node.js • Express • REST APIs
+
+### Databases
+
+PostgreSQL • MySQL • Prisma ORM
+
+### Tools
+
+Git • GitHub • Docker 
+
+---
+
+## Featured Projects
+
+### AMM Trading Engine
+
+Simulation of an Automated Market Maker similar to decentralized exchanges.
+
+### Federated Learning X-Ray
+
+Privacy-preserving medical image classification using federated learning.
+
+---
+
+## Current Focus
+
+* Improving problem-solving skills through DSA.
+* Building production-ready backend systems.
+* Exploring scalable financial infrastructure.
+
+---
+
+## Connect With Me
+
+* LinkedIn: [https://www.linkedin.com/in/sumanth-hegde-6665b5230/]
+* Email: sumanthegde32@gmail.com
+
+Thanks for visiting my profile!
